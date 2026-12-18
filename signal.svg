@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250">
+<title>Aathi Sathguru M — Software development and applied AI</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#081427"/><stop offset="1" stop-color="#112a4c"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#60f5e6" stop-opacity="0"/><stop offset=".42" stop-color="#49f2e2"/><stop offset="1" stop-color="#8290ff"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9ccfff" opacity=".2"/></pattern>
+<style>@keyframes sweep{to{stroke-dashoffset:-640}} .trace{animation:sweep 5s linear infinite}@media(prefers-reduced-motion:reduce){.trace{animation:none}}</style>
+</defs>
+<rect width="1000" height="250" rx="20" fill="url(#bg)"/>
+<rect x="544" width="456" height="250" fill="url(#grid)"/>
+<g fill="none" stroke-width="1.5"><path d="M490 142 C640 140 645 -122 778 92 S953 165 1060 -5" stroke="url(#line)" opacity="0.28"/>
+<path d="M490 145 C640 143 645 -108 778 97 S953 155 1060 3" stroke="url(#line)" opacity="0.30600000000000005"/>
+<path d="M490 148 C640 146 645 -94 778 102 S953 145 1060 11" stroke="url(#line)" opacity="0.332"/>
+<path d="M490 151 C640 149 645 -80 778 107 S953 135 1060 19" stroke="url(#line)" opacity="0.35800000000000004"/>
+<path d="M490 154 C640 152 645 -66 778 112 S953 125 1060 27" stroke="url(#line)" opacity="0.384"/>
+<path d="M490 157 C640 155 645 -52 778 117 S953 115 1060 35" stroke="url(#line)" opacity="0.41000000000000003"/>
+<path d="M490 160 C640 158 645 -38 778 122 S953 105 1060 43" stroke="url(#line)" opacity="0.43600000000000005"/>
+<path d="M490 163 C640 161 645 -24 778 127 S953 95 1060 51" stroke="url(#line)" opacity="0.462"/>
+<path d="M490 166 C640 164 645 -10 778 132 S953 85 1060 59" stroke="url(#line)" opacity="0.488"/>
+<path d="M490 169 C640 167 645 4 778 137 S953 75 1060 67" stroke="url(#line)" opacity="0.514"/>
+<path d="M490 172 C640 170 645 18 778 142 S953 65 1060 75" stroke="url(#line)" opacity="0.54"/>
+<path d="M490 175 C640 173 645 32 778 147 S953 55 1060 83" stroke="url(#line)" opacity="0.5660000000000001"/>
+<path d="M490 178 C640 176 645 46 778 152 S953 45 1060 91" stroke="url(#line)" opacity="0.5920000000000001"/>
+<path d="M490 181 C640 179 645 60 778 157 S953 35 1060 99" stroke="url(#line)" opacity="0.618"/>
+<path d="M490 184 C640 182 645 74 778 162 S953 25 1060 107" stroke="url(#line)" opacity="0.644"/>
+<path d="M490 187 C640 185 645 88 778 167 S953 15 1060 115" stroke="url(#line)" opacity="0.6699999999999999"/>
+<path d="M490 190 C640 188 645 102 778 172 S953 5 1060 123" stroke="url(#line)" opacity="0.696"/>
+<path d="M490 193 C640 191 645 116 778 177 S953 -5 1060 131" stroke="url(#line)" opacity="0.722"/>
+<path d="M490 196 C640 194 645 130 778 182 S953 -15 1060 139" stroke="url(#line)" opacity="0.748"/>
+<path d="M490 199 C640 197 645 144 778 187 S953 -25 1060 147" stroke="url(#line)" opacity="0.774"/>
+<path d="M490 202 C640 200 645 158 778 192 S953 -35 1060 155" stroke="url(#line)" opacity="0.8"/>
+<path d="M490 205 C640 203 645 172 778 197 S953 -45 1060 163" stroke="url(#line)" opacity="0.826"/>
+<path class="trace" d="M490 172 C640 170 645 18 778 142 S953 65 1060 75" stroke="#dbffff" stroke-dasharray="42 598" stroke-linecap="round" stroke-width="3"/>
+</g>
+<g font-family="Arial, sans-serif">
+<text x="48" y="66" font-family="monospace" font-size="19" letter-spacing="2" fill="#62ebdb">&lt;/&gt;  @aathisathguru</text>
+<text x="44" y="140" font-weight="700" font-size="58" letter-spacing="-2" fill="#f4f9ff">Aathi Sathguru M</text>
+<text x="48" y="191" font-size="26" fill="#b6cef0">Software development &amp; applied AI</text>
+</g></svg>
